@@ -5,6 +5,7 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 ## Example
 
 ### John Doe (Example)
+
 - **GitHub Username:** @johndoe
 - **Location:** San Francisco, CA
 - **Background:** Computer Science student learning web development
@@ -17,11 +18,10 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 <!-- Add your introduction below this line -->
 
 ### [Your Name Here]
-- **GitHub Username:** @yourusername
-- **Location:** 
-- **Background:** 
-- **Learning Goals:** 
-- **Fun Fact:** 
-- **Date Added:** 
 
-
+- **GitHub Username:** @yasithbuddhima
+- **Location:** Matara, SL
+- **Background:** Computer Sciense Undergraduate at University of Ruhuna
+- **Learning Goals:** Become a good Mobile Developer and Pass the knowledge to the next generation
+- **Fun Fact:** I can stay on a rope without holding it
+- **Date Added:** 28/01/2026
